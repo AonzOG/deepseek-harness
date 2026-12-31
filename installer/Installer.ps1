@@ -1,3 +1,7 @@
+# DSH Windows Installer
+# Copyright (c) 2026 ChatFiji. All rights reserved.
+# Proprietary license: ChatFiji internal use only. No use, distribution or modification by anyone else.
+# Canonical source: https://github.com/AonzOG/deepseek-harness-installer
 param(
   [string]$Mode = '',
   [string]$Root = '',
